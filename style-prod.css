@@ -111,6 +111,14 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
 
 .s-board { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px 56px; }
 .s-board__title { font: 700 .8rem var(--f-text); letter-spacing: .1em; text-transform: uppercase; color: var(--c-ink-soft); margin: 6px 0; text-align: center; }
+
+/* карточки услуг и блок «О салоне»: заголовки и цены по центру */
+.s-svc__body { text-align: center; }
+.s-svc__body h3 { text-align: center; }
+.s-svc__row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 12px; align-items: baseline; }
+.s-about__body h3 { text-align: center; }
+.s-about__body ul { max-width: 34em; margin-left: auto; margin-right: auto; }
+.s-about__photo figcaption, .s-hero__photo figcaption { text-align: center; }
 .s-board__list { list-style: none; margin: 0; padding: 0; }
 .s-board__row { display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--hair); }
 .s-board__name { font-weight: 600; }
